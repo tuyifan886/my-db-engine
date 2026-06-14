@@ -1,0 +1,10 @@
+[project]
+name = "my-db-engine"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pytest>=9.1.0",
+    "rich>=15.0.0",
+]
