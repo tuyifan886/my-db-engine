@@ -35,5 +35,5 @@ def generate_students_csv(filename, num_rows):
     print(f"✓ 生成了 {num_rows} 行数据到 {filename}")
 
 if __name__ == "__main__":
-    generate_students_csv('large.csv', 30)
+    generate_students_csv('large.csv', 100000)
     print("数据生成完成！")
